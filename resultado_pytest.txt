@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/proyecto/sistema_inventario
+collecting ... collected 3 items
+
+test_inventario.py::test_caso_01_calcular_precio_con_descuento PASSED    [ 33%]
+test_inventario.py::test_caso_02_validar_stock_disponible_caso_limite PASSED [ 66%]
+test_inventario.py::test_caso_03_actualizar_inventario_venta_excede_stock PASSED [100%]
+
+============================== 3 passed in 0.01s ===============================
